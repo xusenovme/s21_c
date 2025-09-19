@@ -1,0 +1,4 @@
+Grep testing
+Another Line
+HELLO pattern
+Test line

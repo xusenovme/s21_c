@@ -1,0 +1,10 @@
+hi
+hello
+test
+school
+pattern
+pattern
+hi school
+grep
+world
+hello world
